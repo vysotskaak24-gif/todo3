@@ -1,0 +1,42 @@
+body {
+    font-family: Arial;
+    background: #f0f0f0;
+    text-align: center;
+}
+
+h1 {
+    color: green;
+}
+
+.box {
+    background: white;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input[type="text"] {
+    width: 70%;
+    padding: 5px;
+}
+
+.row {
+    margin: 10px 0;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.generate {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
